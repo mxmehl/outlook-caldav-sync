@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.3.1](https://github.com/mxmehl/outlook-caldav-sync/compare/v0.3.0...v0.3.1) (2026-12-12)
+
+
+### ⚙️ Chores
+
+* **deps:** lock file maintenance ([#70](https://github.com/mxmehl/outlook-caldav-sync/issues/70)) ([3f62539](https://github.com/mxmehl/outlook-caldav-sync/commit/3f62539d3e99d3857d461867c10b3285c8bbeb55))
+* **deps:** lock file maintenance ([#74](https://github.com/mxmehl/outlook-caldav-sync/issues/74)) ([5b0b2e3](https://github.com/mxmehl/outlook-caldav-sync/commit/5b0b2e3ec97f670133db6db322b1d3fba0e4b52b))
+* **deps:** lock file maintenance ([#77](https://github.com/mxmehl/outlook-caldav-sync/issues/77)) ([3bd6f78](https://github.com/mxmehl/outlook-caldav-sync/commit/3bd6f78716ccc412d6c90ba6f97f3ccc4803e3dc))
+* **deps:** update actions/create-github-app-token action to v3.4.0 ([#68](https://github.com/mxmehl/outlook-caldav-sync/issues/68)) ([553e0dc](https://github.com/mxmehl/outlook-caldav-sync/commit/553e0dcec2031fba9d1f5f034637c765a8b535c3))
+* **deps:** update astral-sh/setup-uv action to v10.4.0 ([#71](https://github.com/mxmehl/outlook-caldav-sync/issues/71)) ([310f812](https://github.com/mxmehl/outlook-caldav-sync/commit/310f812b5cae22da3dd4387fb528610e2adabc14))
+* **deps:** update astral-sh/setup-uv action to v10.4.1 ([#75](https://github.com/mxmehl/outlook-caldav-sync/issues/75)) ([71f91eb](https://github.com/mxmehl/outlook-caldav-sync/commit/71f91ebe0d36e9089c3692e40edb4b0277335680))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([#76](https://github.com/mxmehl/outlook-caldav-sync/issues/76)) ([ffd1ab2](https://github.com/mxmehl/outlook-caldav-sync/commit/ffd1ab259b13cde55842c638dab92e8a08e51aa2))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#78](https://github.com/mxmehl/outlook-caldav-sync/issues/78)) ([984c299](https://github.com/mxmehl/outlook-caldav-sync/commit/984c299366dd31728992698c0ebb3891c806af1b))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.1 ([#72](https://github.com/mxmehl/outlook-caldav-sync/issues/72)) ([433c5d5](https://github.com/mxmehl/outlook-caldav-sync/commit/433c5d5d59f2dd337aa09fe056b6c19bcc3b72f5))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.2 ([#73](https://github.com/mxmehl/outlook-caldav-sync/issues/73)) ([a4d55f3](https://github.com/mxmehl/outlook-caldav-sync/commit/a4d55f3683bc35e53bdc4b2d831cc97c2490ad31))
+
 ## [0.3.0](https://github.com/mxmehl/outlook-caldav-sync/compare/v0.2.3...v0.3.0) (2026-11-20)
 
 
